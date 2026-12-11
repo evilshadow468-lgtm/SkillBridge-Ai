@@ -538,3 +538,5 @@ export async function getVerifiedProof(userIdentifier) {
     issued_at: new Date().toISOString(),
   };
 }
+
+export const checkHealth = checkBackendHealth;
