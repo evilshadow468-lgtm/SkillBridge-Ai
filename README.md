@@ -15,7 +15,7 @@
 - 🗄️ **Full Database Persistence**: Automatic session restoration on reload, multi-resume history timeline, and attempt logging.
 - 📄 **Downloadable PDF Report**: One-click printable candidate skill coverage and assessment report.
 - ⚡ **Hackathon Demo Mode**: Pre-seeded 3-snapshot demo session for offline/reliable live presentations.
-
+https://skill-bridge-ai-33w2.vercel.app/
 ---
 
 ## Architecture
