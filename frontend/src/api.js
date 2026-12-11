@@ -27,6 +27,7 @@ function buildCandidate({
   const cleanName = (name || "Candidate").trim();
   const cleanTarget = (target_role || "AI Systems Specialist").trim();
   const cleanCurrent = (current_role || "Operations & Workflow Analyst").trim();
+  const photoUrl = `https://i.pravatar.cc/150?img=${(Math.abs(Number(id) || 1) % 70) + 1}`;
   const initials = cleanName
     .split(/\s+/)
     .map((p) => p[0]?.toUpperCase())
@@ -87,7 +88,12 @@ function buildCandidate({
     user_id: id,
     resume_id: id,
     name: cleanName,
-    avatar: initials,
+    avatar: photoUrl,
+    avatar_url: photoUrl,
+    photo: photoUrl,
+    photo_url: photoUrl,
+    image: photoUrl,
+    initials,
     country,
     country_code,
     currency_code,
@@ -151,7 +157,7 @@ function getDefaultCandidates() {
   return [
     buildCandidate({
       id: 1,
-      name: "Priya Sharma",
+      name: "Riya Sharma",
       current_role: "Customer Support Team Lead",
       target_role: "AI Operations & Support Systems Specialist",
       country: "United States",
